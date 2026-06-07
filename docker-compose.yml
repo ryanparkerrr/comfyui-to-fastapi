@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  comfy-api-wrapper:
+    build: .
+    container_name: comfy-api-wrapper
+    ports:
+      - "8000:8000"
+    environment:
+      - COMFYUI_ADDRESS=host.docker.internal:8188 # Connect to local host ComfyUI
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

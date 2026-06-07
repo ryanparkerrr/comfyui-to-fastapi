@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Project temporary outputs
+upload_*.png
+output/
+tmp/
+
+# Local configuration
+workflow_api.json
